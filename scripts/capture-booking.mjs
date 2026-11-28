@@ -26,7 +26,38 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = `${ROOT}/assets/screens-raw`;
 const BASE = 'https://demo-klinik.klinara.app';
-const DOMAIN = 'randevu.kliniginiz.com';
+const DOMAIN = 'randevu.merkeziniz.com';
+
+/**
+ * Yalnız ekranda değişen metinler (canlıya yazılmaz): demo kiracının adı
+ * görsellerde kısa "Demo Merkez" olarak görünür; demo kiracıda İngilizce hizmet
+ * çevirisi olmadığı için İngilizce çekimde seçilen hizmetin adı çevrilir.
+ */
+const TEXT = {
+  tr: { 'Demo Güzellik Merkezi': 'Demo Merkez' },
+  en: { 'Demo Güzellik Merkezi': 'Demo Merkez', 'Diode Lazer Epilasyon': 'Diode Laser Hair Removal' },
+};
+
+/** Sayfadaki metin düğümlerini (sonradan gelenler dahil) eşlemeye göre değiştirir. */
+async function replaceText(context, map) {
+  await context.addInitScript((pairs) => {
+    const apply = (root) => {
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      for (let node = walker.nextNode(); node !== null; node = walker.nextNode()) {
+        for (const [from, to] of pairs) {
+          if (node.nodeValue.includes(from)) node.nodeValue = node.nodeValue.split(from).join(to);
+        }
+      }
+      for (const [from, to] of pairs) if (document.title.includes(from)) document.title = document.title.split(from).join(to);
+    };
+    new MutationObserver(() => apply(document.body)).observe(document, {
+      subtree: true,
+      childList: true,
+      characterData: true,
+    });
+    document.addEventListener('DOMContentLoaded', () => apply(document.body));
+  }, Object.entries(map));
+}
 
 /** Telefon: iPhone 17 Pro, 402×874 pt @3x. Üstte status bar, altta Safari çubuğu. */
 const PHONE = { width: 402, height: 874, status: 62, toolbar: 80 };
@@ -83,10 +114,11 @@ async function captureDesktop() {
     locale: 'tr-TR',
     timezoneId: 'Europe/Istanbul',
   });
+  await replaceText(context, TEXT.tr);
   const page = await context.newPage();
   await mockHolds(page);
   await page.goto(`${BASE}/randevu`, { waitUntil: 'networkidle' });
-  await pickSlot(page, { next: 'Devam', service: 'Diş Taşı Temizliği', held: 'Seçtiğiniz saat sizin için tutuluyor' });
+  await pickSlot(page, { next: 'Devam', service: 'Diode Lazer Epilasyon', held: 'Seçtiğiniz saat sizin için tutuluyor' });
   await page.locator('button[aria-haspopup="true"]').first().click();
   await page.mouse.move(2, 680);
   await page.waitForTimeout(600);
@@ -107,16 +139,29 @@ async function capturePhone() {
     locale: 'en-GB',
     timezoneId: 'Europe/Istanbul',
   });
+  await replaceText(context, TEXT.en);
   const page = await context.newPage();
   await mockHolds(page);
   await page.goto(`${BASE}/en/randevu`, { waitUntil: 'networkidle' });
   await pickSlot(page, {
     next: 'Continue',
-    service: 'Scale and polish',
+    service: 'Diode Laser Hair Removal',
     held: 'Your selected time is being held for you',
     tap: true,
   });
   await page.waitForTimeout(600);
+  const overflow = await page.evaluate(() => ({
+    scrollX: window.scrollX,
+    width: document.documentElement.scrollWidth,
+    wide: [...document.querySelectorAll('body *')]
+      .filter((el) => el.getBoundingClientRect().right > window.innerWidth + 1)
+      .slice(0, 5)
+      .map((el) => `${el.tagName}.${String(el.className).slice(0, 60)}`),
+  }));
+  if (overflow.scrollX !== 0 || overflow.width > PHONE.width) console.warn('yatay taşma', overflow);
+  // Saat seçilince odak kaydırması sayfayı yana itebiliyor: kadraj sola hizalanır.
+  await page.evaluate(() => window.scrollTo(0, window.scrollY));
+  await page.waitForTimeout(200);
   const shot = await page.screenshot();
   await context.close();
 

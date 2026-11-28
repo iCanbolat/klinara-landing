@@ -4,7 +4,7 @@
  * Para yok (tutar/ciro gösterilmez), durum akışı Planlandı → Geldi → Tamamlandı.
  */
 export const clinic = {
-  name: "Nişantaşı Diş Kliniği",
+  name: "Nişantaşı Güzellik Merkezi",
   branch: "Nişantaşı",
   /** Online randevu sayfasının bağlı alan adı; landing görselleriyle aynı temsilî ad. */
   domain: "randevu.kliniginiz.com",
@@ -18,15 +18,23 @@ export const patient = {
   phone: "+90 532 418 •• ••",
 } as const;
 
+/** Senaryonun uzmanı (adı tarihsel: sosyal setler de `doctor` olarak kullanır). */
 export const doctor = {
-  name: "Dr. Zeynep Aksoy",
-  title: "Endodonti Uzmanı",
-  initials: "ZA",
+  name: "Elif Yalçın",
+  firstName: "Elif",
+  title: "Uzman Estetisyen",
+  initials: "EY",
 } as const;
 
+/** Takvimde ve uzman seçiminde görünen diğer uzmanlar. */
+export const otherStaff = [
+  { name: "Seda Koç", title: "Cilt Bakım Uzmanı", initials: "SK" },
+  { name: "Derya Arslan", title: "Lazer Uzmanı", initials: "DA" },
+] as const;
+
 export const booking = {
-  service: "Kanal Tedavisi",
-  duration: "60 dk",
+  service: "Lazer Epilasyon",
+  duration: "45 dk",
   dayLabel: "Çar",
   day: "28",
   dateLong: "28 Ekim Çarşamba",
@@ -36,40 +44,44 @@ export const booking = {
 /** Online randevu sayfasındaki hizmetler, kategorilere göre (web-booking'deki gibi). */
 export const serviceCategories = [
   {
-    name: "GENEL DİŞ HEKİMLİĞİ",
+    name: "CİLT BAKIMI",
     services: [
-      { name: "Diş Taşı Temizliği", duration: "45 dk" },
-      { name: "Kanal Tedavisi", duration: "60 dk" },
-      { name: "Kompozit Dolgu", duration: "30 dk" },
-      { name: "Muayene ve Kontrol", duration: "30 dk" },
+      { name: "Hydrafacial", duration: "60 dk" },
+      { name: "Cilt Bakımı", duration: "60 dk" },
     ],
   },
-  { name: "ESTETİK DİŞ HEKİMLİĞİ", services: [{ name: "Diş Beyazlatma", duration: "60 dk" }] },
+  { name: "LAZER & EPİLASYON", services: [{ name: "Lazer Epilasyon", duration: "45 dk" }] },
+  { name: "KAŞ & KİRPİK", services: [{ name: "Kaş Laminasyonu", duration: "45 dk" }] },
 ] as const;
 
-/** Demo "Kanal Tedavisi" tedavi planı şablonu (seed-demo-site.ts), kısaltılmış. */
-export const planStages = [
-  { label: "Kanal tedavisi — 1. seans", service: "Kanal Tedavisi", when: "Randevu: 28 Eki 14:00" },
-  { label: "Kanal tedavisi — 2. seans", service: "Kanal Tedavisi", when: "Randevu: 4 Kas 14:00" },
-  { label: "Kalıcı restorasyon (dolgu)", service: "Kompozit Dolgu", when: "Önerilen: 11 Kas" },
-  { label: "6. ay kontrolü ve röntgen", service: "Muayene ve Kontrol", when: "" },
-] as const;
+/** AI asistan sahnesi: mesai dışı gelen soru, iki saat önerisi, seçilen saat. */
+export const aiChat = {
+  lead: "Ece Kaya",
+  question: "Lazer epilasyon kaç seans sürüyor, bu hafta yer var mı?",
+  askedAt: "23:14",
+  answer:
+    "Merhaba! Lazer epilasyon genellikle 6–8 seans sürer, seanslar 4–6 hafta arayla yapılır. Bu hafta için uygun saatlerimiz:",
+  slots: ["Per 29 Ekim 11:00", "Cum 30 Ekim 16:30"],
+  picked: 1,
+} as const;
+
+export const consentTitle = "Lazer Epilasyon Bilgilendirme ve Onam Formu";
 
 export const consentText = [
-  "KANAL TEDAVİSİ (ENDODONTİK TEDAVİ) BİLGİLENDİRİLMİŞ ONAM FORMU",
+  "LAZER EPİLASYON BİLGİLENDİRME VE ONAM FORMU",
   "",
   "1. İşlemin tanımı",
-  "Kanal tedavisi, dişin iç kısmındaki iltihaplı ya da enfekte dokunun temizlenmesi, kök kanallarının şekillendirilip dezenfekte edilmesi ve doldurulması işlemidir.",
+  "Lazer epilasyon, kıl köklerinin lazer ışığıyla ısıtılarak kalıcı olarak zayıflatılması işlemidir. Sonuç için genellikle birkaç seans gerekir.",
   "",
   "2. Beklenen faydalar",
-  "Ağrının ve enfeksiyonun giderilmesi, dişin ağızda korunması ve çiğneme fonksiyonunun sürdürülmesi.",
+  "Uygulanan bölgede kıl yoğunluğunun belirgin şekilde azalması ve ciltte pürüzsüz bir görünüm.",
   "",
   "3. Olası riskler",
-  "Tedavi sonrası birkaç gün süren hassasiyet, ağrı ya da şişlik.",
+  "Geçici kızarıklık, hassasiyet ya da hafif şişlik; nadiren lekelenme veya yanık.",
   "",
-  "4. Alternatifler",
-  "Dişin çekimi ve sonrasında protez ya da implant ile yerine konması.",
+  "4. Uygulama öncesi ve sonrası",
+  "Seanstan önce güneşlenmemek, sonrasında güneş koruyucu kullanmak gerekir.",
   "",
-  "5. Hasta beyanı",
-  "Hekimim tarafından işlem, riskleri ve alternatifleri hakkında bilgilendirildim; sorularım yanıtlandı.",
+  "5. Danışan beyanı",
+  "Uzmanım tarafından işlem, riskleri ve dikkat edilmesi gerekenler hakkında bilgilendirildim; sorularım yanıtlandı.",
 ] as const;

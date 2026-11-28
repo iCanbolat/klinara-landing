@@ -25,7 +25,7 @@ export async function loader() {
     <title>${site.name} Blog</title>
     <link>${absoluteUrl("/blog")}</link>
     <atom:link href="${absoluteUrl("/rss.xml")}" rel="self" type="application/rss+xml" />
-    <description>Diş ve sağlık klinikleri için klinik yönetimi yazıları.</description>
+    <description>Estetik ve güzellik merkezleri için randevu ve danışan yönetimi yazıları.</description>
     <language>tr</language>
 ${items}
   </channel>

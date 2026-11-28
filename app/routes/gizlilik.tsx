@@ -23,17 +23,17 @@ export default function Privacy() {
   return (
     <LegalPage
       title="Gizlilik Politikası"
-      updated="27 Ekim 2026"
-      lead="Klinara, diş ve sağlık kliniklerinin randevu ve hasta takibini yürüttüğü bir yazılımdır. Bu sayfa web paneli, iOS ve Android uygulamalarında hangi verilerin işlendiğini anlatır."
+      updated="28 Kasım 2026"
+      lead="Klinara, estetik ve güzellik merkezlerinin randevu ve danışan takibini yürüttüğü bir yazılımdır. Bu sayfa web paneli, iOS ve Android uygulamalarında hangi verilerin işlendiğini anlatır."
     >
       <h2>Kim, hangi rolde?</h2>
       <p>
-        Klinikler hastalarına ait bilgileri Klinara'ya kendileri girer. Bu veriler için 6698 sayılı KVKK kapsamında{" "}
-        <strong>veri sorumlusu kliniktir</strong>; Klinara klinik adına ve onun talimatıyla verileri işleyen{" "}
-        <strong>veri işleyendir</strong>. Klinik personelinin hesap bilgileri için ise veri sorumlusu Klinara'dır.
+        Merkezler danışanlarına ait bilgileri Klinara'ya kendileri girer. Bu veriler için 6698 sayılı KVKK kapsamında{" "}
+        <strong>veri sorumlusu merkezdir</strong>; Klinara merkez adına ve onun talimatıyla verileri işleyen{" "}
+        <strong>veri işleyendir</strong>. Merkez personelinin hesap bilgileri için ise veri sorumlusu Klinara'dır.
       </p>
       <p>
-        Hasta iseniz ve kaydınızla ilgili bir talebiniz varsa önce ilgili klinikle iletişime geçin; klinik talebi
+        Danışan iseniz ve kaydınızla ilgili bir talebiniz varsa önce ilgili merkezle iletişime geçin; merkez talebi
         bize iletirse yerine getirmesine yardımcı oluruz.
       </p>
 
@@ -48,19 +48,19 @@ export default function Privacy() {
         <li>Bildirim gönderebilmek için cihazın bildirim anahtarı (Apple APNs / Google FCM).</li>
         <li>Güvenlik ve denetim kayıtları: giriş zamanları, yapılan işlemler, IP adresi.</li>
       </ul>
-      <h3>Klinik adına işlenen hasta verileri</h3>
+      <h3>Merkez adına işlenen danışan verileri</h3>
       <ul>
         <li>Ad soyad, telefon, doğum tarihi gibi kimlik ve iletişim bilgileri.</li>
-        <li>Randevular, tedavi planları, seans kayıtları ve klinik notları (sağlık verisi).</li>
-        <li>Klinik fotoğrafları ve yüklenen dosyalar.</li>
+        <li>Randevular, seans ve paket kayıtları, işlem notları. Notlar cilt durumu ya da alerji gibi sağlık verisi içerebilir.</li>
+        <li>Öncesi/sonrası fotoğrafları ve yüklenen dosyalar.</li>
         <li>Onam formları ve imzaları.</li>
-        <li>WhatsApp üzerinden gönderilen randevu mesajları ve yanıtları.</li>
+        <li>WhatsApp üzerinden gönderilen randevu mesajları, danışanın yazdıkları ve gönderdiği fotoğraf ya da belgeler.</li>
       </ul>
 
       <h2>Uygulama izinleri</h2>
       <ul>
         <li>
-          <strong>Kamera:</strong> yalnız siz fotoğraf çekmeyi seçtiğinizde, hasta dosyasına klinik fotoğrafı eklemek
+          <strong>Kamera:</strong> yalnız siz fotoğraf çekmeyi seçtiğinizde, danışan kartına işlem fotoğrafı eklemek
           için kullanılır.
         </li>
         <li>
@@ -76,8 +76,8 @@ export default function Privacy() {
 
       <h2>Neden işliyoruz?</h2>
       <ul>
-        <li>Hizmeti sunmak: takvim, hasta dosyası, hatırlatma ve bildirimler (sözleşmenin ifası).</li>
-        <li>Hesabınızı ve hasta verilerini korumak: kimlik doğrulama, yetki kontrolü, kötüye kullanım tespiti.</li>
+        <li>Hizmeti sunmak: takvim, danışan kartı, hatırlatma, WhatsApp asistanı ve bildirimler (sözleşmenin ifası).</li>
+        <li>Hesabınızı ve danışan verilerini korumak: kimlik doğrulama, yetki kontrolü, kötüye kullanım tespiti.</li>
         <li>Yasal yükümlülükler: kayıtların mevzuatın öngördüğü süre boyunca saklanması.</li>
       </ul>
       <p>Verileri pazarlama amacıyla kullanmayız, satmayız ve reklam için kimseyle paylaşmayız.</p>
@@ -88,6 +88,10 @@ export default function Privacy() {
         <li>Barındırma ve içerik dağıtımı (sunucu ve Cloudflare).</li>
         <li>Telefon doğrulama SMS'leri (Netgsm) ve e-posta gönderimi.</li>
         <li>WhatsApp mesajları için Meta WhatsApp Business Platform.</li>
+        <li>
+          WhatsApp AI asistanı açıksa, yanıt üretmek için konuşma metni ve merkezin yönergeleri yapay zekâ modeli
+          sağlayıcısına iletilir; bu içerik modeli eğitmek için kullanılmaz.
+        </li>
         <li>Mobil bildirimler için Apple Push Notification service ve Google Firebase Cloud Messaging.</li>
         <li>Hata takibi (uygulama ve sunucu hatalarının teknik ayrıntıları).</li>
       </ul>
@@ -104,7 +108,7 @@ export default function Privacy() {
 
       <h2>Saklama ve silme</h2>
       <p>
-        Veriler, klinikle sözleşme sürdüğü ve mevzuatın gerektirdiği süre boyunca saklanır. Personel hesabınızın ve
+        Veriler, merkezle sözleşme sürdüğü ve mevzuatın gerektirdiği süre boyunca saklanır. Personel hesabınızın ve
         ilişkili verilerin silinmesini nasıl isteyeceğiniz{" "}
         <Link to="/hesap-silme">Hesap ve veri silme</Link> sayfasında anlatılıyor.
       </p>
@@ -118,8 +122,8 @@ export default function Privacy() {
 
       <h2>Çocuklar</h2>
       <p>
-        Uygulamalar klinik personeli içindir ve çocuklara yönelik değildir. Reşit olmayan hastaların kayıtları
-        klinik tarafından, veli onayıyla oluşturulur.
+        Uygulamalar merkez personeli içindir ve çocuklara yönelik değildir. Reşit olmayan danışanların kayıtları
+        merkez tarafından, veli onayıyla oluşturulur.
       </p>
 
       <h2>Değişiklikler</h2>

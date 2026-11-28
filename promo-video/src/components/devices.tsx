@@ -2,6 +2,7 @@ import type { CSSProperties, ReactNode } from "react";
 import { Bell, CalendarDays, ChartColumn, FilePen, LayoutGrid, MessageSquare, Users, BatteryFull, Signal, Wifi } from "lucide-react";
 import { Img, staticFile } from "remotion";
 
+import { doctor } from "../data";
 import { color, sans, serif, shadow } from "../theme";
 
 /** iPhone ekran oranı (1206×2622), landing `Phone` bileşeniyle aynı. */
@@ -20,12 +21,15 @@ export function PhoneFrame({
   children,
   statusBar = true,
   screenColor = color.surface,
+  time = "09:41",
 }: {
   width: number;
   style?: CSSProperties;
   children: ReactNode;
   statusBar?: boolean;
   screenColor?: string;
+  /** Durum çubuğundaki saat. */
+  time?: string;
 }) {
   const k = phoneScreenWidth(width) / 402;
   return (
@@ -52,13 +56,13 @@ export function PhoneFrame({
         }}
       >
         {children}
-        {statusBar ? <StatusBar k={k} /> : null}
+        {statusBar ? <StatusBar k={k} time={time} /> : null}
       </div>
     </div>
   );
 }
 
-function StatusBar({ k }: { k: number }) {
+function StatusBar({ k, time }: { k: number; time: string }) {
   return (
     <div
       style={{
@@ -77,7 +81,7 @@ function StatusBar({ k }: { k: number }) {
         color: color.ink,
       }}
     >
-      <span>09:41</span>
+      <span>{time}</span>
       <div
         style={{
           position: "absolute",
@@ -295,7 +299,7 @@ export function BrowserFrame({
                   justifyContent: "center",
                 }}
               >
-                ZA
+                {doctor.initials}
               </span>
             </span>
           </div>

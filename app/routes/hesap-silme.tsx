@@ -24,7 +24,7 @@ export default function AccountDeletion() {
   return (
     <LegalPage
       title="Hesap ve veri silme"
-      updated="27 Ekim 2026"
+      updated="28 Kasım 2026"
       lead="Klinara (web paneli, iOS ve Android uygulaması) personel hesabınızın ve ona bağlı verilerin silinmesini buradan isteyebilirsiniz."
     >
       <h2>Talep nasıl yapılır?</h2>
@@ -33,14 +33,14 @@ export default function AccountDeletion() {
           Hesabınıza kayıtlı e-posta adresinden <a href={`mailto:${mail}?subject=${subject}`}>{mail}</a> adresine
           “Hesap silme talebi” konulu bir e-posta gönderin.
         </li>
-        <li>E-postada çalıştığınız kliniğin adını ve hesabınızdaki telefon numarasını belirtin.</li>
+        <li>E-postada çalıştığınız merkezin adını ve hesabınızdaki telefon numarasını belirtin.</li>
         <li>
           Kimliğinizi doğrulamak için size bir onay e-postası göndeririz; onayladığınızda silme işlemi başlar ve
           tamamlandığında size bildiririz.
         </li>
       </ol>
       <p>
-        Alternatif olarak kliniğinizin yöneticisinden hesabınızı kapatmasını da isteyebilirsiniz; kapatılan hesapla
+        Alternatif olarak merkezinizin yöneticisinden hesabınızı kapatmasını da isteyebilirsiniz; kapatılan hesapla
         artık giriş yapılamaz.
       </p>
 
@@ -55,18 +55,18 @@ export default function AccountDeletion() {
       <h2>Neler saklanır?</h2>
       <ul>
         <li>
-          <strong>Hasta kayıtları:</strong> randevular, tedavi notları ve fotoğraflar kliniğe aittir; sizin hesabınız
-          silinse de klinik adına saklanmaya devam eder. Bu kayıtların silinmesi için kliniğe başvurulmalıdır.
+          <strong>Danışan kayıtları:</strong> randevular, işlem notları ve fotoğraflar merkeze aittir; sizin hesabınız
+          silinse de merkez adına saklanmaya devam eder. Bu kayıtların silinmesi için merkeze başvurulmalıdır.
         </li>
         <li>
           <strong>Denetim kayıtları:</strong> hangi işlemi kimin yaptığını gösteren kayıtlar, yasal yükümlülükler ve
-          hasta güvenliği gereği mevzuatın öngördüğü süre boyunca tutulur.
+          danışan güvenliği gereği mevzuatın öngördüğü süre boyunca tutulur.
         </li>
       </ul>
 
-      <h2>Hasta iseniz</h2>
+      <h2>Danışan iseniz</h2>
       <p>
-        Kaydınızı tutan klinik veri sorumlusudur. Silme ya da düzeltme talebinizi doğrudan kliniğe iletin. Ayrıntılar{" "}
+        Kaydınızı tutan merkez veri sorumlusudur. Silme ya da düzeltme talebinizi doğrudan merkeze iletin. Ayrıntılar{" "}
         <Link to="/gizlilik">Gizlilik Politikası</Link>'nda.
       </p>
     </LegalPage>

@@ -19,7 +19,7 @@ export async function loader() {
 
 export function meta(_: Route.MetaArgs) {
   return pageMeta({
-    title: "Klinara: Diş ve sağlık klinikleri için randevu ve klinik yönetimi",
+    title: "Klinara: Estetik ve güzellik merkezleri için randevu ve WhatsApp asistanı",
     description: site.description,
     path: "/",
     jsonLd: [

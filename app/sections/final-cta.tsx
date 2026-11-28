@@ -22,7 +22,7 @@ export function FinalCta() {
         />
         <div className="max-w-xl px-7 py-16 md:px-14 md:py-24">
           <h2 className="font-serif text-4xl font-semibold leading-[1.1] tracking-[-0.02em] text-[#F2EFEA] md:text-5xl">
-            Kliniğinizde nasıl çalışacağını birlikte görelim.
+            Merkezinizde nasıl çalışacağını birlikte görelim.
           </h2>
           <p className="mt-5 text-lg text-[#F2EFEA]/85">
             Kısa bir görüşmede kendi hizmetleriniz ve ekibinizle örnek bir gün kuralım.

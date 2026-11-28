@@ -82,7 +82,7 @@ export function BrandScene() {
           ...appear(frame, 28, 18),
         }}
       >
-        Diş ve sağlık klinikleri için.
+        Estetik ve güzellik merkezleri için.
       </div>
     </AbsoluteFill>
   );

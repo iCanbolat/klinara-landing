@@ -45,7 +45,7 @@ export function EndScene() {
       >
         Randevudan onama,
         <br />
-        kliniğiniz <Accent>tek ekranda.</Accent>
+        merkeziniz <Accent>tek ekranda.</Accent>
       </div>
       <div
         style={{
@@ -61,7 +61,7 @@ export function EndScene() {
           ...appear(frame, 20, 20),
         }}
       >
-        Diş ve sağlık klinikleri için takvim, WhatsApp hatırlatma, onam ve tedavi takibi.
+        Estetik ve güzellik merkezleri için takvim, WhatsApp hatırlatma, onam ve AI asistan.
       </div>
       <div style={{ position: "absolute", top: 900, ...appear(frame, 30, 20) }}>
         <Button size={36} style={{ padding: "26px 46px", borderRadius: 22 }}>

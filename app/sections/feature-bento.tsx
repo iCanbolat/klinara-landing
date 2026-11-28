@@ -42,7 +42,7 @@ export function FeatureBento() {
             <div className="inline-flex max-w-full items-center gap-2 rounded-full border border-line bg-raised px-4 py-2 text-[15px]">
               <Lock className="size-3.5 shrink-0 text-accent" strokeWidth={2} aria-hidden />
               <span className="truncate">
-                <span className="text-muted">https://</span>kliniginiz.klinara.app
+                <span className="text-muted">https://</span>merkeziniz.klinara.app
               </span>
             </div>
             <ol className="mt-5 flex flex-wrap items-center gap-x-1.5 gap-y-2 text-sm" aria-label="Randevu adımları">
@@ -62,7 +62,7 @@ export function FeatureBento() {
           <div>
             <CellTitle icon={ShieldCheck}>KVKK ve işlem onamı</CellTitle>
             <p className="mt-3 text-muted">
-              Sürümlü aydınlatma metni ve hizmete özel onam formları. Danışan klinikte tablette imzalar, imzalı PDF
+              Sürümlü aydınlatma metni ve hizmete özel onam formları. Danışan merkezde tablette imzalar, imzalı PDF
               kartına eklenir. Deneyin:
             </p>
           </div>
@@ -73,7 +73,7 @@ export function FeatureBento() {
         <article className="reveal relative flex min-h-[360px] flex-col overflow-hidden rounded-card border border-line bg-raised p-7 lg:col-span-5">
           <CellTitle icon={Package}>Seans paketleri</CellTitle>
           <p className="mt-3 max-w-[40ch] text-muted">
-            12 seanslık paketin 7'si kaldı. Kalan hak, geçerlilik ve kullanım her kalem için ayrı tutulur.
+            8 seanslık kirpik lifting paketinin 5'i kaldı. Kalan hak, geçerlilik ve kullanım her kalem için ayrı tutulur.
           </p>
           <div className="relative -mb-40 mt-8 flex justify-center">
             <Phone name="package" sizes="260px" className="w-[260px]" />
@@ -84,8 +84,8 @@ export function FeatureBento() {
         <article className="reveal flex flex-col justify-between gap-10 rounded-card bg-primary p-7 text-on-primary lg:col-span-3">
           <p className="font-serif text-[28px] font-semibold leading-tight tracking-[-0.015em]">Aynı saate iki randevu yok.</p>
           <p className="text-[15px] leading-relaxed">
-            Bir uygulayıcıya çakışan randevu veritabanı seviyesinde engellenir. Hazırlık ve temizlik payı da takvimde yer
-            tutar.
+            Bir uzmana ya da cihaza çakışan randevu veritabanı seviyesinde engellenir. Hazırlık ve temizlik payı da takvimde
+            yer tutar.
           </p>
         </article>
 

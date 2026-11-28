@@ -1,6 +1,8 @@
 # Klinara promo videosu
 
-Landing hero'sundaki 40 saniyelik tanıtım videosunun kaynağı (Remotion, React).
+Landing hero'sundaki 40 saniyelik tanıtım videosunun kaynağı (Remotion, React). Senaryo estetik ve güzellik
+merkezi üzerinden: sorun → online randevu → takvim → WhatsApp hatırlatma → tablette onam → WhatsApp AI asistanı
+→ uygulamalar → kapanış.
 Ekranlar web paneli, online randevu sayfası ve iOS uygulamasının koddaki yeniden çizimidir; görüntü değildir.
 Fon müziği ve efekt sesleri `scripts/generate-audio.mjs` ile üretilir, lisans gerektirmez.
 
@@ -15,7 +17,7 @@ npm run audio            # public/audio/*.wav (müzik + efektler; dev ve render 
 npm run stills           # out/stills/: her sahnenin anahtar kareleri (kontrol için)
 npm run render           # out/: 1080×1350 MP4, 720×900 MP4, poster
 npm run publish:landing  # out/ → ../public/videos/ (poster WebP'ye çevrilir)
-npm run carousel [-- tedavi-plani]  # out/instagram/<set>/: Instagram carousel PNG + MP4
+npm run carousel [-- canli-takvim]  # out/instagram/<set>/: Instagram carousel PNG + MP4
 ```
 
 ## Nerede ne var?
@@ -24,7 +26,7 @@ npm run carousel [-- tedavi-plani]  # out/instagram/<set>/: Instagram carousel P
 |---|---|
 | `src/KlinaraPromo.tsx` | Ana video: sahne sırası, süreler, geçişler, müzik |
 | `src/scenes/*` | Sahneler (Studio'da "Sahneler" klasöründe tek tek de açılır) |
-| `src/data.ts` | Senaryo verisi: klinik, hasta, hekim, hizmet, tedavi planı aşamaları |
+| `src/data.ts` | Senaryo verisi: güzellik merkezi, danışan, uzman, hizmetler, onam metni, AI asistan sohbeti |
 | `src/theme.ts` | Marka renkleri ve fontlar (landing `app/app.css` ile aynı) |
 | `src/components/devices.tsx` | Telefon, tablet ve web paneli çerçeveleri |
 | `src/social/*` | Instagram içerikleri; aynı token ve sahnelerle. `npm run carousel` → `out/instagram/` |

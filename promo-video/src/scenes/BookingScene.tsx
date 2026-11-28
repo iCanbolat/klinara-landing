@@ -21,7 +21,7 @@ import { progress, stepIndex } from "../anim";
 import { WebsiteFrame } from "../components/devices";
 import { SceneShell } from "../components/scene";
 import { FloatingChip, Sfx, Tap } from "../components/ui";
-import { booking, clinic, doctor, serviceCategories } from "../data";
+import { booking, clinic, doctor, otherStaff, serviceCategories } from "../data";
 import { color } from "../theme";
 
 /**
@@ -405,12 +405,11 @@ function DoctorStep() {
   const options = [
     { name: "Fark etmez", sub: "En uygun saatler gösterilir", initials: "" },
     { name: doctor.name, sub: doctor.title, initials: doctor.initials },
-    { name: "Dr. Elif Yalçın", sub: "Periodontoloji Uzmanı", initials: "EY" },
-    { name: "Dr. Can Öztürk", sub: "Ağız, Diş ve Çene Cerrahı", initials: "CÖ" },
+    ...otherStaff.map((s) => ({ name: s.name, sub: s.title, initials: s.initials })),
   ];
   return (
     <>
-      <CardHeading title="Uygulayıcı seçin" subtitle="Belirli bir hekim seçebilir ya da kliniğe bırakabilirsiniz." />
+      <CardHeading title="Uygulayıcı seçin" subtitle="Belirli bir uzman seçebilir ya da merkeze bırakabilirsiniz." />
       {options.map((d, i) => {
         const on = i === 1 ? chosen : i === 0 ? 1 - chosen : 0;
         return (
@@ -460,7 +459,7 @@ function SlotStep() {
   ];
   return (
     <>
-      <CardHeading title="Tarih ve saat seçin" subtitle="Saatler kliniğin saat diliminde gösteriliyor." />
+      <CardHeading title="Tarih ve saat seçin" subtitle="Saatler merkezin saat diliminde gösteriliyor." />
       {[ChevronLeft, ChevronRight].map((Icon, i) => (
         <span
           key={i}
@@ -673,7 +672,7 @@ export function BookingScene() {
     <SceneShell
       title={
         <>
-          Hasta 7/24
+          Danışan 7/24
           <br />
           online randevu alır.
         </>

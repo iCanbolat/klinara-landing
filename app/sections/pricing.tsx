@@ -36,8 +36,8 @@ function PlanCard({ plan }: { plan: Plan }) {
           <Check className="mt-1 size-4 shrink-0 text-accent" strokeWidth={2.25} aria-hidden />
           <span>
             {plan.practitioners === null
-              ? "Ekibiniz kadar hekim ve uygulayıcı"
-              : `${plan.practitioners} hekim ve uygulayıcıya kadar`}
+              ? "Ekibiniz kadar uzman"
+              : `${plan.practitioners} uzmana kadar`}
             <span className="block text-[13px] text-muted">Resepsiyon ve yönetici hesapları sayılmaz</span>
           </span>
         </li>
@@ -45,8 +45,8 @@ function PlanCard({ plan }: { plan: Plan }) {
           <Check className="mt-1 size-4 shrink-0 text-accent" strokeWidth={2.25} aria-hidden />
           <span>
             {plan.assistantConversations === null
-              ? "WhatsApp asistanı, ihtiyaca göre kota"
-              : `Ayda ${tl.format(plan.assistantConversations)} WhatsApp asistanı sohbeti`}
+              ? "WhatsApp AI asistanı, ihtiyaca göre kota"
+              : `Ayda ${tl.format(plan.assistantConversations)} WhatsApp AI asistanı sohbeti`}
             <span className="block text-[13px] text-muted">Kota dolunca asistan taslak hazırlamaya devam eder</span>
           </span>
         </li>
@@ -77,7 +77,7 @@ export function Pricing() {
             Ek modül yok. Her planda her şey.
           </h2>
           <p className="mt-5 text-lg text-muted">
-            Planlar yalnız şube ve hekim sayısına göre ayrılır. Size uygun fiyat için demo talep edin.
+            Planlar yalnız şube, uzman ve asistan sohbeti sayısına göre ayrılır. Size uygun fiyat için demo talep edin.
           </p>
         </div>
       </div>

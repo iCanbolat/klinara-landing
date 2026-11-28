@@ -12,7 +12,7 @@ export function BlogTeaser({ posts }: { posts: PostMeta[] }) {
       <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 md:py-28 lg:px-8">
         <div className="reveal flex flex-wrap items-end justify-between gap-6">
           <h2 className="max-w-2xl font-serif text-4xl font-semibold leading-[1.1] tracking-[-0.02em] md:text-5xl">
-            Klinik yönetimi üzerine yazılar
+            Merkez yönetimi üzerine yazılar
           </h2>
           <Link to="/blog" className="inline-flex items-center gap-2 font-semibold text-accent hover:underline hover:underline-offset-4">
             Tüm yazılar

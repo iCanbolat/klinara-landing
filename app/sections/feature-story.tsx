@@ -14,8 +14,8 @@ const chapters: Chapter[] = [
   {
     screen: "calendar-agenda",
     title: "Takvim tek bakışta",
-    body: "Günün randevuları uygulayıcıya göre süzülür. Planlandı, onaylandı ve geldi gibi durumlar ilk bakışta ayrılır.",
-    points: ["Ajanda, gün ve hafta görünümü", "Uygulayıcı filtresi", "Çakışan randevu engellenir"],
+    body: "Cilt bakımı, lazer, kaş ve kirpik randevuları uzmana ya da cihaza göre süzülür. Planlandı, geldi ve tamamlandı durumları ilk bakışta ayrılır.",
+    points: ["Ajanda, gün ve hafta görünümü", "Uzman filtresi", "Çakışan randevu engellenir"],
   },
   {
     screen: "appointment-reminders",
@@ -26,15 +26,15 @@ const chapters: Chapter[] = [
   {
     screen: "online-booking",
     visual: "booking",
-    title: "Kendi alan adınızda, hastanın dilinde",
-    body: "Online randevu sayfanız randevu.kliniginiz.com gibi kendi alan adınızda açılır; hasta sayfayı Türkçe, İngilizce, Almanca ya da Rusça görür. Hizmeti seçtiğinde çalışma saatleri, molalar ve dolu randevular düşülür, yalnız uygun saatler listelenir.",
+    title: "Kendi alan adınızda, danışanın dilinde",
+    body: "Online randevu sayfanız randevu.merkeziniz.com gibi kendi alan adınızda açılır; danışan sayfayı Türkçe, İngilizce, Almanca ya da Rusça görür. Hizmeti seçtiğinde çalışma saatleri, molalar ve dolu randevular düşülür, yalnız uygun saatler listelenir.",
     points: ["Kendi alan adınız, HTTPS otomatik", "Hizmet adları ve sayfa metinleri panelden çevrilir", "Yalnız boş saatler, hazırlık payıyla"],
   },
   {
-    screen: "treatment-plan",
-    title: "Tedavi planı, aşama aşama",
-    body: "İmplant, kanal tedavisi ya da ortodonti gibi haftalara yayılan tedavileri aşamalara bölün. Randevu tamamlanınca sıradaki aşamanın tarihi önerilir; randevusu olmayan aşama gözden kaçmaz.",
-    points: ["Şablondan ya da hastaya özel plan", "Tüm aşamaları tek seferde planlama", "Hastaya WhatsApp ile aşama hatırlatması"],
+    screen: "whatsapp-ai",
+    title: "WhatsApp AI asistanı",
+    body: "Gece yarısı gelen \"Lazer epilasyon kaç seans sürer?\" sorusu sabahı beklemez. Asistan hizmetlerinize ve yönergelerinize göre yanıtlar, önce şubeyi sorar, takvimdeki boş saatleri WhatsApp listesi olarak gönderir; danışan saati seçince randevuyu açar. Fiyat ya da kampanya bilgisini yönergelere siz yazarsanız onu da paylaşır.",
+    points: ["Taslak modu: yanıtı ekip onaylayıp gönderir", "Otomatik mod: asistan kendisi yanıtlar", "Randevuya dönmeyen sohbetler aranacaklar listesinde"],
   },
   {
     screen: "whatsapp-thread",
@@ -45,8 +45,8 @@ const chapters: Chapter[] = [
   {
     screen: "report-occupancy",
     title: "Kararları raporlar verir",
-    body: "Doluluk, uygulayıcı performansı, gelmeme ve geri dönüş oranları. Şube ve dönem bazında.",
-    points: ["Uygulayıcı, şube ve gün kırılımı", "Gelmeme ve iptal oranı", "Web panelinden CSV çıktısı"],
+    body: "Doluluk, uzman performansı, gelmeme ve geri dönüş oranları. Şube ve dönem bazında.",
+    points: ["Uzman, şube ve gün kırılımı", "Gelmeme ve iptal oranı", "Web panelinden CSV çıktısı"],
   },
 ];
 
@@ -100,10 +100,10 @@ export function FeatureStory() {
         <div className="reveal max-w-2xl">
           <p className="text-label text-accent">Uygulamada</p>
           <h2 className="mt-4 font-serif text-4xl font-semibold leading-[1.1] tracking-[-0.02em] md:text-5xl">
-            Klinik gününüz, cebinizde.
+            Merkezinizin günü, cebinizde.
           </h2>
           <p className="mt-5 max-w-[56ch] text-lg text-muted">
-            Aşağıdaki ekranlar Klinara iOS uygulamasından ve hastanın gördüğü online randevu sayfasından. Aynı veriler Android uygulamasında ve web panelinde de var.
+            Aşağıdaki ekranlar Klinara iOS uygulamasından ve danışanın gördüğü online randevu sayfasından. Aynı veriler Android uygulamasında ve web panelinde de var.
           </p>
         </div>
 

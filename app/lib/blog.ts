@@ -1,10 +1,10 @@
 /** Blog tipleri ve istemcide de kullanılan yardımcılar (sunucu kodu `blog.server.ts`). */
 
 export const SEGMENTS = {
-  dis: "Diş klinikleri",
-  estetik: "Estetik klinikler",
   guzellik: "Güzellik merkezleri",
+  estetik: "Estetik klinikler",
   fizyoterapi: "Fizyoterapi merkezleri",
+  dis: "Diş klinikleri",
 } as const;
 
 export type Segment = keyof typeof SEGMENTS;

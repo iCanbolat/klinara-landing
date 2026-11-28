@@ -69,7 +69,7 @@ export function PainScene() {
           dağınık mesajlar.
         </>
       }
-      subtitle="Boş kalan koltuk saati geri gelmez."
+      subtitle="Boş kalan seans saati geri gelmez."
       subtitleDelay={52}
     >
       <Scattered
@@ -85,10 +85,10 @@ export function PainScene() {
         }}
       >
         <div style={{ fontFamily: serif, fontStyle: "italic", fontSize: 26, lineHeight: "48px", color: "#3B4A63", whiteSpace: "nowrap" }}>
-          <div>Salı 14.00 — Şule A. dolgu?</div>
+          <div>Salı 14.00 — Şule A. lazer?</div>
           <div style={{ textDecoration: "line-through", opacity: 0.6 }}>Çrş 10.30 — Can Ö.</div>
           <div>Per ?? — Zeynep K. arayacak</div>
-          <div style={{ opacity: 0.7 }}>Cuma tekrar kontrol…</div>
+          <div style={{ opacity: 0.7 }}>Cuma rötuş seansı…</div>
         </div>
       </Scattered>
 
@@ -100,7 +100,7 @@ export function PainScene() {
       >
         <div style={{ display: "flex", alignItems: "center", gap: 12, fontSize: 22, fontWeight: 600 }}>
           <FileSpreadsheet size={30} color="#3F7D4F" strokeWidth={2} />
-          hasta_listesi_son_v3.xlsx
+          danisan_listesi_v3.xlsx
         </div>
         <div style={{ marginTop: 18, display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 6 }}>
           {Array.from({ length: 16 }, (_, i) => (
@@ -173,7 +173,7 @@ export function PainScene() {
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
           <div>
             <div style={{ fontSize: 34, fontWeight: 700 }}>16:30</div>
-            <div style={{ fontSize: 24, color: color.muted, marginTop: 4 }}>Boş koltuk</div>
+            <div style={{ fontSize: 24, color: color.muted, marginTop: 4 }}>Boş seans</div>
           </div>
           <Badge
             tone="danger"

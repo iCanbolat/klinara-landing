@@ -10,7 +10,7 @@ import { cn } from "~/lib/cn";
  * bağlanır ve kök alan adında CNAME olmaz. `scripts/capture-booking.mjs` telefon
  * görüntüsünün Safari çubuğuna aynı adı işler.
  */
-export const BOOKING_DOMAIN = "randevu.kliniginiz.com";
+export const BOOKING_DOMAIN = "randevu.merkeziniz.com";
 
 /** Masaüstü tarayıcı penceresi: üç nokta ve ortada adres çubuğu. Adres metindir, görüntü değil. */
 export function BrowserFrame({

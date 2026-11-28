@@ -10,7 +10,7 @@ export const site = {
   /** Mevcut müşterilerin "Giriş" linki (yönetim paneli). */
   adminUrl: "https://yonetim.klinara.app",
   description:
-    "Diş ve sağlık klinikleri için randevu, WhatsApp hatırlatma, KVKK onamı ve seans paketi takibi. Web, iOS ve Android.",
+    "Estetik ve güzellik merkezleri için randevu takvimi, WhatsApp hatırlatma, soruları yanıtlayıp randevu açan WhatsApp AI asistanı, KVKK onamı ve seans paketi takibi. Web, iOS ve Android.",
 } as const;
 
 export const nav = [

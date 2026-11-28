@@ -52,7 +52,7 @@ export function WhatsAppFlow() {
             </h2>
             <p className="mt-5 text-lg text-muted">
               Meta onaylı şablonlarla, kendi WhatsApp Business numaranızdan. Pazarlama mesajı gönderilmez, yalnız
-              randevuyla ilgili bildirim gider.
+              randevuyla ilgili bildirim gider. Danışan yazdığında AI asistanı soruyu yanıtlayıp randevuya çevirebilir.
             </p>
           </div>
 

@@ -3,6 +3,7 @@ import { linearTiming, TransitionSeries } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
 import { AbsoluteFill, staticFile } from "remotion";
 
+import { AiAssistantScene } from "./scenes/AiAssistantScene";
 import { AppsScene } from "./scenes/AppsScene";
 import { BookingScene } from "./scenes/BookingScene";
 import { BrandScene } from "./scenes/BrandScene";
@@ -10,13 +11,12 @@ import { CalendarScene } from "./scenes/CalendarScene";
 import { ConsentScene } from "./scenes/ConsentScene";
 import { EndScene } from "./scenes/EndScene";
 import { PainScene } from "./scenes/PainScene";
-import { TreatmentScene } from "./scenes/TreatmentScene";
 import { WhatsAppScene } from "./scenes/WhatsAppScene";
 import { color } from "./theme";
 
 /**
- * Landing hero promo videosu: sorun → marka → tek hastanın yolculuğu
- * (online randevu, takvim, WhatsApp hatırlatma, onam, tedavi planı) → uygulamalar → kapanış.
+ * Landing hero promo videosu: sorun → marka → tek danışanın yolculuğu
+ * (online randevu, takvim, WhatsApp hatırlatma, onam) → WhatsApp AI asistanı → uygulamalar → kapanış.
  * Sahne süreleri toplamı 1305 kare; 8 geçiş × 12 kare örtüşmeyle 1209 kare (40,3 sn).
  */
 export function KlinaraPromo() {
@@ -47,8 +47,8 @@ export function KlinaraPromo() {
           <ConsentScene />
         </TransitionSeries.Sequence>
         <TransitionSeries.Transition presentation={fade()} timing={linearTiming({ durationInFrames: 12 })} />
-        <TransitionSeries.Sequence name="Tedavi planı" durationInFrames={165}>
-          <TreatmentScene />
+        <TransitionSeries.Sequence name="AI asistan" durationInFrames={165}>
+          <AiAssistantScene />
         </TransitionSeries.Sequence>
         <TransitionSeries.Transition presentation={fade()} timing={linearTiming({ durationInFrames: 12 })} />
         <TransitionSeries.Sequence name="Uygulamalar" durationInFrames={120}>

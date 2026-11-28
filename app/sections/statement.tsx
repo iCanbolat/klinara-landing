@@ -12,7 +12,7 @@ const sources = [
   {
     icon: NotebookPen,
     label: "Randevu defteri",
-    text: "Salı 14.00 Şule A. dolgu?",
+    text: "Salı 14.00 Şule A. lazer?",
     textClass: "font-serif italic",
     rotate: -5,
     x: 0,
@@ -28,7 +28,7 @@ const sources = [
   {
     icon: FileSpreadsheet,
     label: "Excel",
-    text: "hasta_listesi_son_v3.xlsx",
+    text: "danisan_listesi_son_v3.xlsx",
     textClass: "font-mono text-[13px]",
     rotate: -2.5,
     x: 8,
@@ -37,9 +37,9 @@ const sources = [
 
 /** Aynı bilgilerin Klinara'daki tek takvim satırları. */
 const rows = [
-  { time: "10:30", name: "Şule Aydın", service: "Kompozit Dolgu", status: "Onaylandı", origin: "Resepsiyon" },
-  { time: "14:00", name: "Zeynep Kaya", service: "Diş Taşı Temizliği", status: "Onaylandı", origin: "WhatsApp" },
-  { time: "15:00", name: "Can Öztürk", service: "Kanal Tedavisi", status: "Planlandı", origin: "Online" },
+  { time: "10:30", name: "Şule Aydın", service: "Lazer Epilasyon", status: "Onaylandı", origin: "Resepsiyon" },
+  { time: "14:00", name: "Zeynep Kaya", service: "Cilt Bakımı", status: "Onaylandı", origin: "WhatsApp" },
+  { time: "15:00", name: "Can Öztürk", service: "Kaş Laminasyonu", status: "Planlandı", origin: "Online" },
 ];
 
 function FlowVisual() {
@@ -137,7 +137,7 @@ export function Statement() {
           <span className="text-muted">Klinara hepsini tek bir akışta toplar.</span>
         </p>
         <p className="mt-6 max-w-[52ch] text-lg text-muted">
-          Resepsiyon, hekim ve uygulayıcılar aynı takvimi görür. Randevunun nereden geldiği, danışana giden her mesaj ve
+          Resepsiyon, uzmanlar ve uygulayıcılar aynı takvimi görür. Randevunun nereden geldiği, danışana giden her mesaj ve
           imzalanan her onam kayıt altında kalır.
         </p>
       </div>

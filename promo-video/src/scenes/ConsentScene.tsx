@@ -5,7 +5,7 @@ import { progress, tween } from "../anim";
 import { TabletFrame } from "../components/devices";
 import { SceneShell } from "../components/scene";
 import { Badge, Button, Checkbox, FloatingChip, Sfx, Tap } from "../components/ui";
-import { consentText, patient } from "../data";
+import { consentText, consentTitle, patient } from "../data";
 import { color, sans, serif } from "../theme";
 
 const TABLET = { x: 40, y: 450, w: 1000, h: 760 };
@@ -34,13 +34,13 @@ export function ConsentScene() {
           kâğıtsız.
         </>
       }
-      subtitle="İmzalı PDF, hasta kartında."
+      subtitle="İmzalı PDF, danışan kartında."
     >
       <TabletFrame width={TABLET.w} height={TABLET.h} style={{ left: TABLET.x, top: TABLET.y }}>
         <div style={{ position: "absolute", inset: 0, fontFamily: sans, color: color.ink }}>
           <div style={{ position: "absolute", top: 28, left: 36, fontSize: 17, color: color.muted }}>Belge 1 / 1</div>
           <div style={{ position: "absolute", top: 52, left: 36, fontFamily: serif, fontSize: 31, fontWeight: 600 }}>
-            Kanal Tedavisi Bilgilendirilmiş Onam Formu
+            {consentTitle}
           </div>
           <div style={{ position: "absolute", top: 96, left: 36, fontSize: 16, color: color.muted }}>Sürüm 1</div>
 
@@ -231,7 +231,7 @@ export function ConsentScene() {
           translate: `0px ${(1 - progress(frame, T.pdf, 16)) * 40}px`,
         }}
       >
-        Kanal Tedavisi Onamı.pdf
+        Lazer Epilasyon Onamı.pdf
         <Badge tone="solid" size={18}>
           İmzalandı
         </Badge>

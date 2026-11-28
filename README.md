@@ -89,7 +89,7 @@ pnpm screens
 
 Masaüstü Türkçe (dil menüsü açık), telefon İngilizce. Saat seçimindeki tutma isteği tarayıcıda
 sahte yanıtla karşılanır; canlıya hiçbir yazma isteği gitmez. Adres çubuklarındaki alan adı
-(`randevu.kliniginiz.com`) temsilîdir: masaüstünde `app/components/browser.tsx`, telefonda script'teki
+(`randevu.merkeziniz.com`) temsilîdir: masaüstünde `app/components/browser.tsx`, telefonda script'teki
 `DOMAIN`. Yüklü Google Chrome gerekir.
 
 `pnpm brand` marka görsellerini (`public/brand`, favicon, `og.png`) `assets/brand/klinara-logo-source.png`

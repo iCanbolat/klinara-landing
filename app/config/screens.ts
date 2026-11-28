@@ -4,25 +4,25 @@
  * Ekranlardaki kişi ve rakamlar uygulamanın örnek verisidir.
  */
 export const screens = {
-  dashboard: "Klinara iOS uygulamasında günün randevuları, doluluk ve personel işlem sayısını gösteren genel bakış ekranı",
-  "calendar-agenda": "Takvimde günün randevuları, uygulayıcı filtreleri ve randevu durumları",
-  "calendar-day": "Takvimin gün ızgarası görünümü, uygulayıcılara göre randevu blokları",
-  appointment: "Randevu detayı: saat, hizmet ve planlandı, onaylandı, geldi adımlarıyla durum takibi",
+  dashboard: "Klinara iOS uygulamasında güzellik merkezinin günlük randevuları, doluluk ve personel işlem sayısını gösteren genel bakış ekranı",
+  "calendar-agenda": "Takvimde lazer epilasyon ve kirpik lifting randevuları, uzman filtreleri ve randevu durumları",
+  "calendar-day": "Takvimin gün ızgarası görünümü, uzmanlara göre randevu blokları",
+  appointment: "Randevu detayı: saat, hizmet ve planlandı, geldi, tamamlandı adımlarıyla durum takibi",
   "appointment-reminders": "Randevu detayında gönderilen WhatsApp hatırlatmaları ve randevu geçmişi",
-  "booking-slots": "Yeni randevu ekranında seçilen hizmete göre boş saatler",
+  "booking-slots": "Yeni randevu ekranında seçilen hizmete ve uzmana göre boş saatler",
   /**
    * Canlı online randevu sayfası (apps/web-booking, demo kiracı), İngilizce, mobil.
    * `pnpm capture:booking` ile çekilir. Kiracı temalı; koyu sürümü yok, iki klasörde aynı görüntü.
    */
-  "online-booking": "Online randevu sayfasının İngilizce sürümü telefonda: kliniğin kendi alan adında tarih ve boş saat seçimi",
-  customers: "Danışan listesi, etiketler ve arama",
-  customer: "Danışan kartında randevu, işlem notu ve paket zaman çizelgesi",
-  package: "Seans paketi detayı: kalan hak, geçerlilik ve kalem bazında kullanım",
-  "treatment-plan": "İmplant tedavi planı: tamamlanan aşamalar, randevusu olmayan sıradaki aşama, planla ve WhatsApp ile hatırlat",
+  "online-booking": "Online randevu sayfasının İngilizce sürümü telefonda: Demo Merkez'in kendi alan adında tarih ve boş saat seçimi",
+  customers: "Güzellik merkezinin danışan listesi, etiketler ve arama",
+  customer: "Danışan kartında randevu, işlem notu ve seans paketi zaman çizelgesi",
+  package: "Kirpik lifting ve cilt bakımı seans paketi: kalan hak, geçerlilik ve kalem bazında kullanım",
   "whatsapp-thread": "WhatsApp konuşması: otomatik hatırlatma, danışanın saat değişikliği isteği ve personelin uygulamadan yazdığı yanıt",
+  "whatsapp-ai": "WhatsApp AI asistanı: şube seçimi, gün başlıklı boş saat listesi, danışanın listeden seçtiği saat ve açılan randevu",
   "message-log": "Mesaj günlüğü: ulaşan, okunan ve gönderilemeyen bildirimler",
   "reminder-settings": "Şubeye özel hatırlatma saatleri ayarı",
-  "report-occupancy": "Doluluk raporu, uygulayıcılara göre grafik",
+  "report-occupancy": "Doluluk raporu, uzmanlara göre grafik",
 } as const;
 
 export type ScreenName = keyof typeof screens;

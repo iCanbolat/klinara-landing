@@ -135,7 +135,7 @@ function DemoRequestDialog({
               Talebiniz bize ulaştı
             </h2>
             <p className="mt-3 text-[15px] leading-relaxed text-muted">
-              En kısa sürede sizi arayıp kliniğinize uygun bir tanıtım saati ayarlayacağız.
+              En kısa sürede sizi arayıp merkezinize uygun bir tanıtım saati ayarlayacağız.
             </p>
             <button type="button" className={buttonClass("secondary", "md", "mt-7 w-full")} onClick={close}>
               Kapat
@@ -148,7 +148,7 @@ function DemoRequestDialog({
               Demo talep edin
             </h2>
             <p className="mt-2 text-[15px] leading-relaxed text-muted">
-              Bilgilerinizi bırakın, sizi arayıp kliniğinize uygun bir tanıtım saati ayarlayalım.
+              Bilgilerinizi bırakın, sizi arayıp merkezinize uygun bir tanıtım saati ayarlayalım.
             </p>
 
             <form ref={formRef} onSubmit={onSubmit} className="mt-6 grid gap-4">
@@ -163,7 +163,7 @@ function DemoRequestDialog({
                   className={inputClass}
                 />
               </Field>
-              <Field id={`${fieldId}-clinic`} label="Klinik adı">
+              <Field id={`${fieldId}-clinic`} label="Merkez adı">
                 <input
                   id={`${fieldId}-clinic`}
                   name="clinic"
@@ -190,7 +190,7 @@ function DemoRequestDialog({
                     className={inputClass}
                   />
                 </Field>
-                <Field id={`${fieldId}-practitioners`} label="Hekim sayısı">
+                <Field id={`${fieldId}-practitioners`} label="Uzman sayısı">
                   <input
                     id={`${fieldId}-practitioners`}
                     name="practitioners"

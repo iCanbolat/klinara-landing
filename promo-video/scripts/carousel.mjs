@@ -14,7 +14,9 @@ import { renderMedia, renderStill, selectComposition } from "@remotion/renderer"
 /** Set → Root.tsx kompozisyon öneki, slayt sayısı ve video slaytları. */
 const SETS = {
   "telefon-maliyeti": { prefix: "Slayt", count: 9, videos: ["07"] },
-  "tedavi-plani": { prefix: "Tedavi", count: 8, videos: ["08"] },
+  "cok-dilli": { prefix: "Dil", count: 8, videos: ["02"] },
+  "randevu-degistir": { prefix: "Degistir", count: 8, videos: ["04"] },
+  "canli-takvim": { prefix: "Takvim", count: 8, videos: ["04"] },
 };
 
 const args = process.argv.slice(2);

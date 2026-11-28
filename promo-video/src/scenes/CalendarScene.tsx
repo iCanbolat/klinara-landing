@@ -6,7 +6,7 @@ import { progress } from "../anim";
 import { BrowserFrame } from "../components/devices";
 import { SceneShell } from "../components/scene";
 import { Badge, Sfx } from "../components/ui";
-import { booking, doctor, patient } from "../data";
+import { booking, doctor, otherStaff, patient } from "../data";
 import { color, serif, shadow } from "../theme";
 
 const HOUR = 92;
@@ -27,13 +27,13 @@ type Block = {
 };
 
 const EXISTING: Block[] = [
-  { col: 0, start: 9, hours: 1, name: "Ayşe Yılmaz", service: "Kanal Tedavisi", status: "Tamamlandı" },
-  { col: 0, start: 10.5, hours: 0.5, name: "Mehmet Demir", service: "Muayene ve Kontrol", status: "Geldi" },
-  { col: 0, start: 12, hours: 0.75, name: "Selin Koç", service: "Diş Taşı Temizliği", status: "Onaylandı" },
-  { col: 1, start: 9.5, hours: 1, name: "Elif Şahin", service: "Kompozit Dolgu", status: "Tamamlandı" },
-  { col: 1, start: 11, hours: 1, name: "Burak Aydın", service: "Diş Beyazlatma", status: "Onaylandı" },
-  { col: 1, start: 13, hours: 0.5, name: "Merve Çelik", service: "Muayene ve Kontrol", status: "Planlandı" },
-  { col: 1, start: 14.5, hours: 1, name: "Deniz Arslan", service: "Kanal Tedavisi", status: "Planlandı" },
+  { col: 0, start: 9, hours: 0.75, name: "Ayşe Yılmaz", service: "Lazer Epilasyon", status: "Tamamlandı" },
+  { col: 0, start: 10.5, hours: 0.75, name: "Melis Demir", service: "Kaş Laminasyonu", status: "Geldi" },
+  { col: 0, start: 12, hours: 0.75, name: "Selin Koç", service: "Lazer Epilasyon", status: "Onaylandı" },
+  { col: 1, start: 9.5, hours: 1, name: "Ezgi Şahin", service: "Hydrafacial", status: "Tamamlandı" },
+  { col: 1, start: 11, hours: 1, name: "Buse Aydın", service: "Cilt Bakımı", status: "Onaylandı" },
+  { col: 1, start: 13, hours: 0.75, name: "Merve Çelik", service: "Kaş Laminasyonu", status: "Planlandı" },
+  { col: 1, start: 14.5, hours: 1, name: "Deniz Arslan", service: "Hydrafacial", status: "Planlandı" },
 ];
 
 const clock = (h: number) => `${String(Math.floor(h)).padStart(2, "0")}:${h % 1 === 0.5 ? "30" : h % 1 === 0.75 ? "45" : "00"}`;
@@ -88,7 +88,7 @@ export function CalendarScene() {
     extrapolateRight: "clamp",
   });
 
-  const fresh: Block = { col: 0, start: 14, hours: 1, name: patient.name, service: booking.service, status: "Planlandı" };
+  const fresh: Block = { col: 0, start: 14, hours: 0.75, name: patient.name, service: booking.service, status: "Planlandı" };
 
   return (
     <SceneShell title="Takvime anında düşer." subtitle="Ekip aynı takvimi görür; çakışma olmaz." panelTop={320}>
@@ -149,7 +149,7 @@ export function CalendarScene() {
             overflow: "hidden",
           }}
         >
-          {[doctor.name, "Dr. Can Öztürk"].map((name, i) => (
+          {[doctor.name, otherStaff[0].name].map((name, i) => (
             <div
               key={name}
               style={{

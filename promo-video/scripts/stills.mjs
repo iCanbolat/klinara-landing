@@ -21,7 +21,7 @@ const defaults = [
   "Takvim:60", "Takvim:92",
   "WhatsApp:60", "WhatsApp:150",
   "Onam:100", "Onam:160",
-  "TedaviPlani:100", "TedaviPlani:150",
+  "AiAsistan:60", "AiAsistan:110", "AiAsistan:160",
   "Uygulamalar:100",
   "Kapanis:120",
 ];

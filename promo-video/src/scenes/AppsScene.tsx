@@ -76,7 +76,7 @@ export function AppsScene() {
     <SceneShell
       title={
         <>
-          Klinik gününüz
+          Merkezinizin günü
           <br />
           cebinizde.
         </>
@@ -92,10 +92,10 @@ export function AppsScene() {
         path="dashboard"
       >
         <div style={{ position: "absolute", top: 22, left: 28, fontFamily: serif, fontSize: 30, fontWeight: 600 }}>
-          Merhaba, {doctor.name}
+          Merhaba, {doctor.firstName}
         </div>
         <div style={{ position: "absolute", top: 66, left: 28, fontSize: 16, color: color.muted }}>
-          {booking.dateLong} · Kliniğinizin bugünkü durumu
+          {booking.dateLong} · Merkezinizin bugünkü durumu
         </div>
         <div style={{ position: "absolute", top: 108, left: 28, display: "grid", gridTemplateColumns: "1fr 1fr", gap: 14 }}>
           <Kpi label="BUGÜNKÜ RANDEVU" icon={<CalendarDays {...iconProps} />} value={today} sub="9 aktif · 3 tamamlandı" width={268} />
@@ -124,7 +124,7 @@ export function AppsScene() {
             </span>
           </div>
           <div style={{ position: "absolute", top: 134, left: 24, right: 24, fontFamily: serif, fontSize: 34, fontWeight: 600, lineHeight: 1.15 }}>
-            Merhaba, {doctor.name}
+            Merhaba, {doctor.firstName}
           </div>
           <div style={{ position: "absolute", top: 222, left: 24, fontSize: 18, color: color.muted }}>{booking.dateLong}</div>
 
@@ -162,7 +162,7 @@ export function AppsScene() {
           >
             {[
               { time: booking.time, name: patient.name, service: booking.service, badge: "Onaylandı" },
-              { time: "15:00", name: "Burak Şahin", service: "Ortodonti Kontrolü", badge: "Planlandı" },
+              { time: "15:00", name: "Ezgi Tan", service: "Hydrafacial", badge: "Planlandı" },
             ].map((r, i) => (
               <div
                 key={r.name}

@@ -6,28 +6,36 @@ import { cn } from "~/lib/cn";
 
 export const faqs = [
   {
-    q: "Klinara hangi klinikler için uygun?",
-    a: "Öncelikle diş klinikleri için; tıp estetiği, fizyoterapi ve seans bazlı çalışan diğer sağlık klinikleri için de tasarlandı. Tek hekimli muayenehaneden çok şubeli gruplara kadar aynı sistem kullanılır.",
+    q: "Klinara hangi işletmeler için uygun?",
+    a: "Öncelikle güzellik merkezleri ve estetik klinikler için: cilt bakımı, lazer epilasyon, kaş ve kirpik, bölgesel incelme gibi seans bazlı hizmetler. Fizyoterapi merkezleri ve randevuyla çalışan diğer klinikler de aynı sistemi kullanabilir. Tek uzmanlı stüdyodan çok şubeli zincirlere kadar aynı sistem kullanılır.",
   },
   {
     q: "WhatsApp hatırlatmaları nasıl çalışıyor?",
-    a: "Kliniğinizin WhatsApp Business numarasını WhatsApp Business Platform üzerinden bağlarsınız. Onay, hatırlatma ve iptal mesajları Meta onaylı şablonlarla gider; danışan hatırlatmadaki butonla randevuyu onaylar ya da iptal eder. Pazarlama mesajı gönderilmez.",
+    a: "Merkezinizin WhatsApp Business numarasını WhatsApp Business Platform üzerinden bağlarsınız. Onay, hatırlatma ve iptal mesajları Meta onaylı şablonlarla gider; danışan hatırlatmadaki butonla randevuyu onaylar ya da iptal eder. Pazarlama mesajı gönderilmez.",
+  },
+  {
+    q: "WhatsApp AI asistanı ne yapar?",
+    a: "Danışan WhatsApp'tan yazdığında hizmetleriniz, şubeleriniz ve sizin yazdığınız yönergelerle soruyu yanıtlar; takvimdeki boş saatleri önerir ve danışan onaylayınca randevuyu açar. Fiyat ya da kampanya bilgisini yönergelere yazarsanız onu da paylaşır; yazmadığınız bilgiyi uydurmaz, ekibe bırakır. Randevuya dönmeyen sohbetler aranacaklar listesine düşer.",
+  },
+  {
+    q: "Asistan danışana ekipten habersiz mi yazar?",
+    a: "Siz seçersiniz. Taslak modunda asistan yanıtı hazırlar, ekip kontrol edip gönderir; otomatik modda kendisi yanıtlar. Konuşmayı istediğiniz an devralabilirsiniz. Aylık sohbet kotası plana göre değişir; kota dolunca asistan taslak hazırlamaya devam eder.",
   },
   {
     q: "KVKK ve onam süreci nasıl yönetiliyor?",
-    a: "Aydınlatma metni sürümlü tutulur ve hangi danışanın hangi sürümü onayladığı kayıt altındadır. Hizmete özel işlem onamları klinikte tablette imzalanır, imzalı PDF danışan kartına eklenir. Metinlerin içeriği kliniğinize aittir; hukuk danışmanınızla gözden geçirmenizi öneririz.",
+    a: "Aydınlatma metni sürümlü tutulur ve hangi danışanın hangi sürümü onayladığı kayıt altındadır. Hizmete özel işlem onamları merkezde tablette imzalanır, imzalı PDF danışan kartına eklenir. Metinlerin içeriği merkezinize aittir; hukuk danışmanınızla gözden geçirmenizi öneririz.",
   },
   {
     q: "Online randevu sayfası kendi alan adımızla çalışır mı?",
-    a: "Evet. Sayfanız kliniginiz.klinara.app adresinde hazır gelir. İsterseniz randevu.kliniginiz.com gibi kendi alan adınızı bağlarsınız: alan adı sağlayıcınızda tek bir CNAME kaydı açmanız yeterli, HTTPS sertifikası otomatik kurulur.",
+    a: "Evet. Sayfanız merkeziniz.klinara.app adresinde hazır gelir. İsterseniz randevu.merkeziniz.com gibi kendi alan adınızı bağlarsınız: alan adı sağlayıcınızda tek bir CNAME kaydı açmanız yeterli, HTTPS sertifikası otomatik kurulur.",
   },
   {
     q: "Randevu sayfası başka dillerde de yayınlanabilir mi?",
-    a: "Evet. Sayfa Türkçenin yanında İngilizce, Almanca ve Rusça açılabilir; hasta dili sayfanın üstünden seçer. Düğmeler ve adımlar hazır çevrili gelir. Hizmet adlarını, SSS'yi ve sayfa yazılarını web panelindeki Çeviriler ekranından siz çevirirsiniz; çevrilmemiş metin Türkçe görünür.",
+    a: "Evet. Sayfa Türkçenin yanında İngilizce, Almanca ve Rusça açılabilir; danışan dili sayfanın üstünden seçer. Düğmeler ve adımlar hazır çevrili gelir. Hizmet adlarını, SSS'yi ve sayfa yazılarını web panelindeki Çeviriler ekranından siz çevirirsiniz; çevrilmemiş metin Türkçe görünür.",
   },
   {
     q: "Mobil uygulama var mı?",
-    a: "Ekibiniz için iOS ve Android uygulaması var: takvim, danışan kartı, WhatsApp konuşmaları, paketler ve raporlar. Web paneli aynı verilerle çalışır.",
+    a: "Ekibiniz için iOS ve Android uygulaması var: takvim, danışan kartı, WhatsApp konuşmaları ve asistan taslakları, paketler ve raporlar. Web paneli aynı verilerle çalışır.",
   },
   {
     q: "Ekipte kim neyi görebilir?",

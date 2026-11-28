@@ -90,7 +90,7 @@ export function HeroVideo({ className }: { className?: string }) {
         loop
         playsInline
         preload="auto"
-        aria-label="Klinara tanıtım videosu: online randevu, takvim, WhatsApp hatırlatma, tablette onam ve tedavi planı"
+        aria-label="Klinara tanıtım videosu: online randevu, takvim, WhatsApp hatırlatma, tablette onam ve WhatsApp AI asistanı"
         onPlay={() => {
           setPlaying(true);
           setStarted(true);

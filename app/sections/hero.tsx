@@ -14,14 +14,14 @@ export function Hero() {
             style={{ "--i": 0 } as React.CSSProperties}
           >
             Randevudan onama,
-            <br className="hidden sm:block" /> kliniğiniz <em className="font-semibold text-accent">tek ekranda.</em>
+            <br className="hidden sm:block" /> merkeziniz <em className="font-semibold text-accent">tek ekranda.</em>
           </h1>
           <p
             className="animate-rise mt-6 max-w-[46ch] text-lg leading-relaxed text-muted"
             style={{ "--i": 1 } as React.CSSProperties}
           >
-            Diş ve sağlık klinikleri için takvim, WhatsApp hatırlatma, KVKK onamı ve seans takibi. Web, iOS ve
-            Android'de.
+            Estetik ve güzellik merkezleri için takvim, WhatsApp hatırlatma ve soruları yanıtlayıp randevuya çeviren
+            AI asistanı. KVKK onamı ve seans takibi de içinde; web, iOS ve Android'de.
           </p>
           <div className="animate-rise mt-9 flex flex-wrap gap-3" style={{ "--i": 2 } as React.CSSProperties}>
             <DemoRequestButton size="lg">

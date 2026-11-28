@@ -1,6 +1,6 @@
 /**
  * Fiyatlandırma: add-on yok, her planda tüm özellikler var. Planlar yalnız
- * kapasitede (şube, hekim/uygulayıcı ve asistan sohbeti) ayrışır. Rakamlar
+ * kapasitede (şube, uzman/uygulayıcı ve asistan sohbeti) ayrışır. Rakamlar
  * KDV hariç.
  *
  * ⚠️ `klinara/packages/shared/src/plans.ts` ile SENKRON. Çok Şubeli teklif
@@ -29,7 +29,7 @@ export const plans: Plan[] = [
     branches: 1,
     practitioners: 2,
     assistantConversations: 300,
-    summary: "Tek hekimli muayenehane ve küçük diş klinikleri için.",
+    summary: "Tek uzmanla çalışan stüdyolar ve küçük güzellik salonları için.",
   },
   {
     id: "klinik",
@@ -38,7 +38,7 @@ export const plans: Plan[] = [
     branches: 1,
     practitioners: 8,
     assistantConversations: 1000,
-    summary: "Resepsiyonu ve birden çok uygulayıcısı olan klinikler için.",
+    summary: "Resepsiyonu ve birden çok uzmanı olan estetik ve güzellik merkezleri için.",
     featured: true,
   },
   {
@@ -48,7 +48,7 @@ export const plans: Plan[] = [
     branches: null,
     practitioners: null,
     assistantConversations: null,
-    summary: "Birden fazla şubesi olan gruplar için; şube ve hekim sayınıza göre teklif.",
+    summary: "Birden fazla şubesi olan zincirler için; şube ve uzman sayınıza göre teklif.",
     custom: true,
   },
 ];
@@ -82,14 +82,14 @@ export const includedFeatures: { group: string; items: string[] }[] = [
     items: [
       "WhatsApp onay ve hatırlatma mesajları",
       "İki yönlü WhatsApp gelen kutusu",
+      "WhatsApp AI asistanı: soru yanıtlama ve randevu",
       "Gönderim, ulaşma ve okunma kaydı",
     ],
   },
   {
-    group: "Klinik",
+    group: "Merkez",
     items: [
       "KVKK aydınlatma metni ve işlem onamı, tablet imza",
-      "Çok aşamalı tedavi planı",
       "Danışan kartı, notlar, fotoğraf ve belgeler",
       "Seans paketi ve kalan hak takibi",
     ],
