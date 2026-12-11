@@ -51,7 +51,7 @@ export default function Privacy() {
       <h3>Merkez adına işlenen danışan verileri</h3>
       <ul>
         <li>Ad soyad, telefon, doğum tarihi gibi kimlik ve iletişim bilgileri.</li>
-        <li>Randevular, seans ve paket kayıtları, işlem notları. Notlar cilt durumu ya da alerji gibi sağlık verisi içerebilir.</li>
+        <li>Randevular, seans ve paket kayıtları.</li>
         <li>Öncesi/sonrası fotoğrafları ve yüklenen dosyalar.</li>
         <li>Onam formları ve imzaları.</li>
         <li>WhatsApp üzerinden gönderilen randevu mesajları, danışanın yazdıkları ve gönderdiği fotoğraf ya da belgeler.</li>
