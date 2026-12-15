@@ -44,9 +44,9 @@ function PlanCard({ plan }: { plan: Plan }) {
         <li className="flex items-start gap-3">
           <Check className="mt-1 size-4 shrink-0 text-accent" strokeWidth={2.25} aria-hidden />
           <span>
-            {plan.assistantConversations === null
-              ? "WhatsApp AI asistanı, ihtiyaca göre kota"
-              : `Ayda ${tl.format(plan.assistantConversations)} WhatsApp AI asistanı sohbeti`}
+            {plan.assistantReplies === null
+              ? "Şube başına WhatsApp AI asistanı kotası"
+              : `Ayda ${tl.format(plan.assistantReplies)} WhatsApp AI asistanı cevabı`}
             <span className="block text-[13px] text-muted">Kota dolunca asistan taslak hazırlamaya devam eder</span>
           </span>
         </li>
@@ -77,7 +77,7 @@ export function Pricing() {
             Ek modül yok. Her planda her şey.
           </h2>
           <p className="mt-5 text-lg text-muted">
-            Planlar yalnız şube, uzman ve asistan sohbeti sayısına göre ayrılır. Size uygun fiyat için demo talep edin.
+            Planlar yalnız şube, uzman ve asistan cevabı sayısına göre ayrılır. Size uygun fiyat için demo talep edin.
           </p>
         </div>
       </div>

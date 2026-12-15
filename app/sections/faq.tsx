@@ -7,7 +7,7 @@ import { cn } from "~/lib/cn";
 export const faqs = [
   {
     q: "Klinara hangi işletmeler için uygun?",
-    a: "Öncelikle güzellik merkezleri ve estetik klinikler için: cilt bakımı, lazer epilasyon, kaş ve kirpik, bölgesel incelme gibi seans bazlı hizmetler. Fizyoterapi merkezleri ve randevuyla çalışan diğer klinikler de aynı sistemi kullanabilir. Tek uzmanlı stüdyodan çok şubeli zincirlere kadar aynı sistem kullanılır.",
+    a: "Öncelikle güzellik merkezleri ve estetik merkezler için: cilt bakımı, lazer epilasyon, kaş ve kirpik, bölgesel incelme gibi seans bazlı hizmetler. Kuaför, tırnak ve kaş-kirpik stüdyoları gibi randevuyla çalışan diğer salonlar da aynı sistemi kullanabilir. Tek uzmanlı stüdyodan çok şubeli zincirlere kadar aynı sistem kullanılır.",
   },
   {
     q: "WhatsApp hatırlatmaları nasıl çalışıyor?",
@@ -19,7 +19,7 @@ export const faqs = [
   },
   {
     q: "Asistan danışana ekipten habersiz mi yazar?",
-    a: "Siz seçersiniz. Taslak modunda asistan yanıtı hazırlar, ekip kontrol edip gönderir; otomatik modda kendisi yanıtlar. Konuşmayı istediğiniz an devralabilirsiniz. Aylık sohbet kotası plana göre değişir; kota dolunca asistan taslak hazırlamaya devam eder.",
+    a: "Siz seçersiniz. Taslak modunda asistan yanıtı hazırlar, ekip kontrol edip gönderir; otomatik modda kendisi yanıtlar. Konuşmayı istediğiniz an devralabilirsiniz. Aylık cevap üretme kotası plana göre değişir; kota dolunca asistan taslak hazırlamaya devam eder.",
   },
   {
     q: "KVKK ve onam süreci nasıl yönetiliyor?",

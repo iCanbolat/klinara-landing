@@ -14,7 +14,7 @@ export async function loader() {
 export function meta(_: Route.MetaArgs) {
   return pageMeta({
     title: "Blog | Klinara",
-    description: "Güzellik merkezleri, estetik klinikler, fizyoterapi merkezleri ve diş klinikleri için randevu, iletişim, KVKK ve seans takibi üzerine pratik yazılar.",
+    description: "Güzellik ve estetik merkezleri için randevu, iletişim, KVKK ve seans takibi üzerine pratik yazılar.",
     path: "/blog",
   });
 }
@@ -38,7 +38,7 @@ export default function BlogIndex({ loaderData }: Route.ComponentProps) {
           Merkez yönetimi üzerine yazılar
         </h1>
         <p className="animate-rise mt-5 max-w-[56ch] text-lg text-muted" style={{ "--i": 1 } as React.CSSProperties}>
-          Randevu, iletişim, KVKK ve seans takibi üzerine; güzellik merkezleri, estetik klinikler, fizyoterapi merkezleri ve diş klinikleri için
+          Randevu, iletişim, KVKK ve seans takibi üzerine; güzellik ve estetik merkezleri için
           pratik notlar.
         </p>
       </header>

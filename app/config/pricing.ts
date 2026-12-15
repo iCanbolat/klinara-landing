@@ -1,10 +1,10 @@
 /**
- * Fiyatlandırma: add-on yok, her planda tüm özellikler var. Planlar yalnız
- * kapasitede (şube, uzman/uygulayıcı ve asistan sohbeti) ayrışır. Rakamlar
- * KDV hariç.
+ * Fiyatlandırma: özellik modülü yok, her planda tüm özellikler var. Planlar
+ * yalnız kapasitede (şube, uzman/uygulayıcı ve asistan cevabı) ayrışır;
+ * kapasite ek kalemlerle büyür (`addonPrices`). Rakamlar KDV hariç.
  *
- * ⚠️ `klinara/packages/shared/src/plans.ts` ile SENKRON. Çok Şubeli teklif
- * planı: fiyat ve sınırlar ihtiyaca göre (`custom`), kartta sayı yok.
+ * ⚠️ `klinara/packages/shared/src/plans.ts` (`PLANS`, `ADDON_PRICES`) ile
+ * SENKRON. Çok Şubeli = Merkez + şube/uzman başına ek kalem; kartta sayı yok.
  */
 export type Plan = {
   id: string;
@@ -14,8 +14,8 @@ export type Plan = {
   /** Teklif planında `null` (ihtiyaca göre). */
   branches: number | null;
   practitioners: number | null;
-  /** Aylık WhatsApp asistanı sohbeti; teklif planında `null`. */
-  assistantConversations: number | null;
+  /** Aylık WhatsApp asistanı cevabı; Çok Şubeli'de `null` (şube başına). */
+  assistantReplies: number | null;
   summary: string;
   custom?: boolean;
   featured?: boolean;
@@ -25,19 +25,19 @@ export const plans: Plan[] = [
   {
     id: "baslangic",
     name: "Başlangıç",
-    monthly: 1750,
+    monthly: 2600,
     branches: 1,
-    practitioners: 2,
-    assistantConversations: 300,
+    practitioners: 3,
+    assistantReplies: 900,
     summary: "Tek uzmanla çalışan stüdyolar ve küçük güzellik salonları için.",
   },
   {
     id: "klinik",
-    name: "Klinik",
-    monthly: 3500,
+    name: "Merkez",
+    monthly: 6200,
     branches: 1,
     practitioners: 8,
-    assistantConversations: 1000,
+    assistantReplies: 3000,
     summary: "Resepsiyonu ve birden çok uzmanı olan estetik ve güzellik merkezleri için.",
     featured: true,
   },
@@ -47,11 +47,21 @@ export const plans: Plan[] = [
     monthly: null,
     branches: null,
     practitioners: null,
-    assistantConversations: null,
-    summary: "Birden fazla şubesi olan zincirler için; şube ve uzman sayınıza göre teklif.",
+    assistantReplies: null,
+    summary: "Birden fazla şubesi olan zincirler için; Merkez planına şube ve uzman başına ek.",
     custom: true,
   },
 ];
+
+/** Ek kalemler (₺/ay, KDV hariç) — Çok Şubeli bunlarla hesaplanır. */
+export const addonPrices = {
+  branch: 1800,
+  practitioner: 350,
+  assistantReplyPack: { size: 500, price: 550 },
+} as const;
+
+/** Kurucu müşteri: 2 ay ücretsiz + plan bedelinde ömür boyu %20. */
+export const founderOffer = { freeMonths: 2, discountRate: 0.2 } as const;
 
 /** Yıllık ödemede 12 ay yerine 10 ay ödenir. */
 export const PAID_MONTHS_PER_YEAR = 10;

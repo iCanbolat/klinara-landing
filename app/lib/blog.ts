@@ -2,9 +2,7 @@
 
 export const SEGMENTS = {
   guzellik: "Güzellik merkezleri",
-  estetik: "Estetik klinikler",
-  fizyoterapi: "Fizyoterapi merkezleri",
-  dis: "Diş klinikleri",
+  estetik: "Estetik merkezler",
 } as const;
 
 export type Segment = keyof typeof SEGMENTS;
