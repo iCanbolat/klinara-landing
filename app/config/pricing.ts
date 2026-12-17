@@ -25,7 +25,7 @@ export const plans: Plan[] = [
   {
     id: "baslangic",
     name: "Başlangıç",
-    monthly: 2600,
+    monthly: 3200,
     branches: 1,
     practitioners: 3,
     assistantReplies: 900,
@@ -34,7 +34,7 @@ export const plans: Plan[] = [
   {
     id: "klinik",
     name: "Merkez",
-    monthly: 6200,
+    monthly: 7500,
     branches: 1,
     practitioners: 8,
     assistantReplies: 3000,
@@ -55,9 +55,9 @@ export const plans: Plan[] = [
 
 /** Ek kalemler (₺/ay, KDV hariç) — Çok Şubeli bunlarla hesaplanır. */
 export const addonPrices = {
-  branch: 1800,
-  practitioner: 350,
-  assistantReplyPack: { size: 500, price: 550 },
+  branch: 2200,
+  practitioner: 400,
+  assistantReplyPack: { size: 500, price: 700 },
 } as const;
 
 /** Kurucu müşteri: 2 ay ücretsiz + plan bedelinde ömür boyu %20. */
