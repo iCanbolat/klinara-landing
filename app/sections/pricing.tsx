@@ -47,7 +47,7 @@ function PlanCard({ plan }: { plan: Plan }) {
             {plan.assistantReplies === null
               ? "Şube başına WhatsApp AI asistanı kotası"
               : `Ayda ${tl.format(plan.assistantReplies)} WhatsApp AI asistanı cevabı`}
-            <span className="block text-[13px] text-muted">Kota dolunca asistan taslak hazırlamaya devam eder</span>
+            <span className="block text-[13px] text-muted">Kota dolunca ek cevap paketi alınabilir</span>
           </span>
         </li>
         <li className="flex items-center gap-3">

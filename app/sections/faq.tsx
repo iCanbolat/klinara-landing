@@ -19,7 +19,7 @@ export const faqs = [
   },
   {
     q: "Asistan danışana ekipten habersiz mi yazar?",
-    a: "Siz seçersiniz. Taslak modunda asistan yanıtı hazırlar, ekip kontrol edip gönderir; otomatik modda kendisi yanıtlar. Konuşmayı istediğiniz an devralabilirsiniz. Aylık cevap üretme kotası plana göre değişir; kota dolunca asistan taslak hazırlamaya devam eder.",
+    a: "Siz seçersiniz. Taslak modunda asistan yanıtı hazırlar, ekip kontrol edip gönderir; otomatik modda kendisi yanıtlar. Konuşmayı istediğiniz an devralabilirsiniz. Aylık cevap üretme kotası plana göre değişir; kota dolunca asistan o ay cevap üretmeyi durdurur, size bildirim gelir ve ek cevap paketiyle devam edebilirsiniz.",
   },
   {
     q: "KVKK ve onam süreci nasıl yönetiliyor?",
