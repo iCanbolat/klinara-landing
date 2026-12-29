@@ -19,7 +19,7 @@ const sources = [
   },
   {
     icon: MessageCircle,
-    label: "WhatsApp",
+    label: "WhatsApp ve Instagram",
     text: "Yarın 15.00'e alabilir miyiz?",
     textClass: "",
     rotate: 3.5,
@@ -52,7 +52,7 @@ function FlowVisual() {
       className="grid items-center gap-6 rounded-card border border-line bg-raised p-5 sm:p-7 md:grid-cols-[minmax(0,0.8fr)_auto_minmax(0,1.2fr)]"
     >
       {/* Önce: üç ayrı araç, düzensiz. Bölüm görününce hizalanıp soluklaşır. */}
-      <div className="grid gap-3" aria-label="Önce: defter, WhatsApp ve Excel">
+      <div className="grid gap-3" aria-label="Önce: defter, WhatsApp ve Instagram mesajları, Excel">
         {sources.map((source, i) => (
           <motion.div
             key={source.label}
@@ -133,7 +133,7 @@ export function Statement() {
     <section className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-20 sm:px-6 md:py-28 lg:grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)] lg:gap-16 lg:px-8">
       <div className="reveal">
         <p className="font-serif text-3xl font-semibold leading-[1.15] tracking-[-0.02em] md:text-[40px]">
-          Kâğıt defter, dağınık WhatsApp yazışmaları ve Excel tabloları.{" "}
+          Kâğıt defter, dağınık WhatsApp ve Instagram mesajları, Excel tabloları.{" "}
           <span className="text-muted">Klinara hepsini tek bir akışta toplar.</span>
         </p>
         <p className="mt-6 max-w-[52ch] text-lg text-muted">

@@ -20,8 +20,8 @@ export function Hero() {
             className="animate-rise mt-6 max-w-[46ch] text-lg leading-relaxed text-muted"
             style={{ "--i": 1 } as React.CSSProperties}
           >
-            Estetik ve güzellik merkezleri için takvim, WhatsApp hatırlatma ve soruları yanıtlayıp randevuya çeviren
-            AI asistanı. KVKK onamı ve seans takibi de içinde; web, iOS ve Android'de.
+            Estetik ve güzellik merkezleri için takvim, WhatsApp hatırlatma ve WhatsApp ile Instagram'dan gelen soruları
+            randevuya çeviren AI asistanı. KVKK onamı ve seans takibi de içinde; web, iOS ve Android'de.
           </p>
           <div className="animate-rise mt-9 flex flex-wrap gap-3" style={{ "--i": 2 } as React.CSSProperties}>
             <DemoRequestButton size="lg">

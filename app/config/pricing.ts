@@ -14,7 +14,7 @@ export type Plan = {
   /** Teklif planında `null` (ihtiyaca göre). */
   branches: number | null;
   practitioners: number | null;
-  /** Aylık WhatsApp asistanı cevabı; Çok Şubeli'de `null` (şube başına). */
+  /** Aylık asistan cevabı, WhatsApp ve Instagram ortak; Çok Şubeli'de `null` (şube başına). */
   assistantReplies: number | null;
   summary: string;
   custom?: boolean;
@@ -91,8 +91,8 @@ export const includedFeatures: { group: string; items: string[] }[] = [
     group: "İletişim",
     items: [
       "WhatsApp onay ve hatırlatma mesajları",
-      "İki yönlü WhatsApp gelen kutusu",
-      "WhatsApp AI asistanı: soru yanıtlama ve randevu",
+      "WhatsApp ve Instagram DM gelen kutusu",
+      "WhatsApp ve Instagram AI asistanı: soru yanıtlama ve randevu",
       "Gönderim, ulaşma ve okunma kaydı",
     ],
   },

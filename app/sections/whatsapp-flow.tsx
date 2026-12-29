@@ -10,7 +10,7 @@ const steps = [
   {
     icon: CalendarPlus,
     title: "Randevu oluşturulur",
-    body: "Resepsiyondan, mobil uygulamadan ya da online randevu sayfanızdan.",
+    body: "Resepsiyondan, online randevu sayfanızdan ya da WhatsApp ve Instagram'da yanıt veren asistandan.",
   },
   {
     icon: CalendarCheck,
@@ -52,7 +52,7 @@ export function WhatsAppFlow() {
             </h2>
             <p className="mt-5 text-lg text-muted">
               Meta onaylı şablonlarla, kendi WhatsApp Business numaranızdan. Pazarlama mesajı gönderilmez, yalnız
-              randevuyla ilgili bildirim gider. Danışan yazdığında AI asistanı soruyu yanıtlayıp randevuya çevirebilir.
+              randevuyla ilgili bildirim gider. Instagram'dan alınan randevunun onayı ve hatırlatması da WhatsApp'tan iletilir.
             </p>
           </div>
 

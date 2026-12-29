@@ -45,9 +45,9 @@ function PlanCard({ plan }: { plan: Plan }) {
           <Check className="mt-1 size-4 shrink-0 text-accent" strokeWidth={2.25} aria-hidden />
           <span>
             {plan.assistantReplies === null
-              ? "Şube başına WhatsApp AI asistanı kotası"
-              : `Ayda ${tl.format(plan.assistantReplies)} WhatsApp AI asistanı cevabı`}
-            <span className="block text-[13px] text-muted">Kota dolunca ek cevap paketi alınabilir</span>
+              ? "Şube başına AI asistanı kotası"
+              : `Ayda ${tl.format(plan.assistantReplies)} AI asistanı cevabı`}
+            <span className="block text-[13px] text-muted">WhatsApp ve Instagram ortak; dolunca ek paket alınabilir</span>
           </span>
         </li>
         <li className="flex items-center gap-3">

@@ -14,12 +14,16 @@ export const faqs = [
     a: "Merkezinizin WhatsApp Business numarasını WhatsApp Business Platform üzerinden bağlarsınız. Onay, hatırlatma ve iptal mesajları Meta onaylı şablonlarla gider; danışan hatırlatmadaki butonla randevuyu onaylar ya da iptal eder. Pazarlama mesajı gönderilmez.",
   },
   {
-    q: "WhatsApp AI asistanı ne yapar?",
-    a: "Danışan WhatsApp'tan yazdığında hizmetleriniz, şubeleriniz ve sizin yazdığınız yönergelerle soruyu yanıtlar; takvimdeki boş saatleri önerir ve danışan onaylayınca randevuyu açar. Fiyat ya da kampanya bilgisini yönergelere yazarsanız onu da paylaşır; yazmadığınız bilgiyi uydurmaz, ekibe bırakır. Randevuya dönmeyen sohbetler aranacaklar listesine düşer.",
+    q: "AI asistanı ne yapar?",
+    a: "Danışan WhatsApp'tan ya da Instagram DM'den yazdığında hizmetleriniz, şubeleriniz ve sizin yazdığınız yönergelerle soruyu yanıtlar; takvimdeki boş saatleri önerir ve danışan onaylayınca randevuyu açar. Fiyat ya da kampanya bilgisini yönergelere yazarsanız onu da paylaşır; yazmadığınız bilgiyi uydurmaz, ekibe bırakır. Randevuya dönmeyen sohbetler aranacaklar listesine düşer.",
+  },
+  {
+    q: "Instagram DM'den randevu alınabilir mi?",
+    a: "Evet. Merkezinizin Instagram hesabını kurulumda birlikte bağlarız; tüm şubeler aynı hesabı kullanır. Otomatik modda asistan boş saati önerir, ad soyad ve telefonu alıp randevuyu sohbet içinde açar. Taslak modunda ekibin onayladığı yanıtla online randevu bağlantınızı paylaşır. Onay ve hatırlatma mesajları danışana WhatsApp'tan gider.",
   },
   {
     q: "Asistan danışana ekipten habersiz mi yazar?",
-    a: "Siz seçersiniz. Taslak modunda asistan yanıtı hazırlar, ekip kontrol edip gönderir; otomatik modda kendisi yanıtlar. Konuşmayı istediğiniz an devralabilirsiniz. Aylık cevap üretme kotası plana göre değişir; kota dolunca asistan o ay cevap üretmeyi durdurur, size bildirim gelir ve ek cevap paketiyle devam edebilirsiniz.",
+    a: "Siz seçersiniz. Taslak modunda asistan yanıtı hazırlar, ekip kontrol edip gönderir; otomatik modda kendisi yanıtlar. Mod, WhatsApp ve Instagram için ayrı seçilir. Konuşmayı istediğiniz an devralabilirsiniz. Aylık cevap üretme kotası iki kanalda ortaktır ve plana göre değişir; kota dolunca asistan o ay cevap üretmeyi durdurur, size bildirim gelir ve ek cevap paketiyle devam edebilirsiniz.",
   },
   {
     q: "KVKK ve onam süreci nasıl yönetiliyor?",

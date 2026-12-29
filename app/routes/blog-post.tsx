@@ -96,7 +96,7 @@ export default function BlogPost({ loaderData }: Route.ComponentProps) {
       <aside className="mt-16 max-w-[68ch] rounded-card bg-sage-soft p-7 md:p-9">
         <p className="font-serif text-2xl font-semibold tracking-[-0.015em]">Bunları tek yerde yönetmek ister misiniz?</p>
         <p className="mt-3 text-muted">
-          Klinara takvimi, WhatsApp hatırlatmayı ve AI asistanını, KVKK onamını ve seans takibini estetik ve güzellik
+          Klinara takvimi, WhatsApp hatırlatmayı, WhatsApp ve Instagram AI asistanını, KVKK onamını ve seans takibini estetik ve güzellik
           merkezleri için tek sistemde toplar.
         </p>
         <div className="mt-6 flex flex-wrap items-center gap-4">

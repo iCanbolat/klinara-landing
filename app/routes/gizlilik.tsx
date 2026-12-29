@@ -23,7 +23,7 @@ export default function Privacy() {
   return (
     <LegalPage
       title="Gizlilik Politikası"
-      updated="28 Kasım 2026"
+      updated="29 Aralık 2026"
       lead="Klinara, estetik ve güzellik merkezlerinin randevu ve danışan takibini yürüttüğü bir yazılımdır. Bu sayfa web paneli, iOS ve Android uygulamalarında hangi verilerin işlendiğini anlatır."
     >
       <h2>Kim, hangi rolde?</h2>
@@ -55,6 +55,7 @@ export default function Privacy() {
         <li>Öncesi/sonrası fotoğrafları ve yüklenen dosyalar.</li>
         <li>Onam formları ve imzaları.</li>
         <li>WhatsApp üzerinden gönderilen randevu mesajları, danışanın yazdıkları ve gönderdiği fotoğraf ya da belgeler.</li>
+        <li>Merkez Instagram hesabını bağladıysa, hesaba gelen ve hesaptan gönderilen doğrudan mesajlar ile yazan kişinin kullanıcı adı.</li>
       </ul>
 
       <h2>Uygulama izinleri</h2>
@@ -76,7 +77,7 @@ export default function Privacy() {
 
       <h2>Neden işliyoruz?</h2>
       <ul>
-        <li>Hizmeti sunmak: takvim, danışan kartı, hatırlatma, WhatsApp asistanı ve bildirimler (sözleşmenin ifası).</li>
+        <li>Hizmeti sunmak: takvim, danışan kartı, hatırlatma, WhatsApp ve Instagram asistanı ve bildirimler (sözleşmenin ifası).</li>
         <li>Hesabınızı ve danışan verilerini korumak: kimlik doğrulama, yetki kontrolü, kötüye kullanım tespiti.</li>
         <li>Yasal yükümlülükler: kayıtların mevzuatın öngördüğü süre boyunca saklanması.</li>
       </ul>
@@ -87,9 +88,9 @@ export default function Privacy() {
       <ul>
         <li>Barındırma ve içerik dağıtımı (sunucu ve Cloudflare).</li>
         <li>Telefon doğrulama SMS'leri (Netgsm) ve e-posta gönderimi.</li>
-        <li>WhatsApp mesajları için Meta WhatsApp Business Platform.</li>
+        <li>WhatsApp mesajları için Meta WhatsApp Business Platform, Instagram mesajları için Meta Instagram API.</li>
         <li>
-          WhatsApp AI asistanı açıksa, yanıt üretmek için konuşma metni ve merkezin yönergeleri yapay zekâ modeli
+          WhatsApp ya da Instagram AI asistanı açıksa, yanıt üretmek için konuşma metni ve merkezin yönergeleri yapay zekâ modeli
           sağlayıcısına iletilir; bu içerik modeli eğitmek için kullanılmaz.
         </li>
         <li>Mobil bildirimler için Apple Push Notification service ve Google Firebase Cloud Messaging.</li>

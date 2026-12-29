@@ -32,14 +32,14 @@ const chapters: Chapter[] = [
   },
   {
     screen: "whatsapp-ai",
-    title: "WhatsApp AI asistanı",
-    body: "Gece yarısı gelen \"Lazer epilasyon kaç seans sürer?\" sorusu sabahı beklemez. Asistan hizmetlerinize ve yönergelerinize göre yanıtlar, önce şubeyi sorar, takvimdeki boş saatleri WhatsApp listesi olarak gönderir; danışan saati seçince randevuyu açar. Fiyat ya da kampanya bilgisini yönergelere siz yazarsanız onu da paylaşır.",
-    points: ["Taslak modu: yanıtı ekip onaylayıp gönderir", "Otomatik mod: asistan kendisi yanıtlar", "Randevuya dönmeyen sohbetler aranacaklar listesinde"],
+    title: "WhatsApp ve Instagram AI asistanı",
+    body: "Gece yarısı gelen \"Lazer epilasyon kaç seans sürer?\" sorusu sabahı beklemez. Asistan hizmetlerinize ve yönergelerinize göre yanıtlar, önce şubeyi sorar, takvimdeki boş saatleri WhatsApp listesi olarak gönderir; danışan saati seçince randevuyu açar. Instagram DM'den gelen soruları da aynı yönergelerle yanıtlar.",
+    points: ["Taslak ya da otomatik mod, her kanal için ayrı seçilir", "Fiyat ve kampanyayı yalnız siz isterseniz paylaşır", "Randevuya dönmeyen sohbetler aranacaklar listesinde"],
   },
   {
     screen: "whatsapp-thread",
     title: "WhatsApp konuşmaları uygulamada",
-    body: "Danışan mesajları ekibin ortak gelen kutusuna düşer. Otomatik hatırlatmalar ve yanıtlarınız aynı konuşmada kalır.",
+    body: "Danışan mesajları ekibin ortak gelen kutusuna düşer. Otomatik hatırlatmalar ve yanıtlarınız aynı konuşmada kalır. Web panelinde Instagram DM'leri de aynı kutuda toplanır.",
     points: ["Kendi işletme numaranızdan", "Okunmamış ve kapalı ayrımı", "Konuşmadan randevu yönetimi"],
   },
   {
