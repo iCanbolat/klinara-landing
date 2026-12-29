@@ -51,8 +51,8 @@ export function WhatsAppFlow() {
               Hatırlatmayı WhatsApp üstlenir
             </h2>
             <p className="mt-5 text-lg text-muted">
-              Meta onaylı şablonlarla, kendi WhatsApp Business numaranızdan. Pazarlama mesajı gönderilmez, yalnız
-              randevuyla ilgili bildirim gider. Instagram'dan alınan randevunun onayı ve hatırlatması da WhatsApp'tan iletilir.
+              Meta onaylı şablonlarla, kendi WhatsApp Business numaranızdan. Kampanya ve yeniden
+              davet mesajları yalnız izin veren danışanlara gider. Instagram'dan alınan randevunun onayı ve hatırlatması da WhatsApp'tan iletilir.
             </p>
           </div>
 

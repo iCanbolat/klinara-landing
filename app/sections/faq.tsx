@@ -11,7 +11,7 @@ export const faqs = [
   },
   {
     q: "WhatsApp hatırlatmaları nasıl çalışıyor?",
-    a: "Merkezinizin WhatsApp Business numarasını WhatsApp Business Platform üzerinden bağlarsınız. Onay, hatırlatma ve iptal mesajları Meta onaylı şablonlarla gider; danışan hatırlatmadaki butonla randevuyu onaylar ya da iptal eder. Pazarlama mesajı gönderilmez.",
+    a: "Merkezinizin WhatsApp Business numarasını WhatsApp Business Platform üzerinden bağlarsınız. Onay, hatırlatma ve iptal mesajları Meta onaylı şablonlarla gider; danışan hatırlatmadaki butonla randevuyu onaylar ya da iptal eder. Kampanya, doğum günü ve yeniden davet mesajları yalnız izin veren danışanlara gönderilir; danışan mesajdaki butonla bu izni istediği an geri alabilir.",
   },
   {
     q: "AI asistanı ne yapar?",
